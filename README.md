@@ -1,4 +1,6 @@
-![Version](https://img.shields.io/badge/Version-0.3.3-green.svg)
+![Version](https://img.shields.io/badge/Version-1.0.2-green.svg)
+
+Like this project? Consider tipping me: [https://github.com/sponsors/bartobri](https://github.com/sponsors/bartobri)
 
 No More Secrets
 ===============
@@ -11,13 +13,13 @@ This command works on piped data. Pipe any ASCII or UTF-8 text to `nms`,
 and it will apply the Hollywood effect, initially showing encrypted data,
 then starting a decryption sequence to reveal the original plain-text characters.
 
-![Screenshot](http://www.brianbarto.info/extern/images/nms/nms.gif)
+![Screenshot](http://www.brianbarto.info/media/pubfiles/nms.gif)
 
 Also included in this project is a program called `sneakers` that recreates
 what we see in the above movie clip. Note that this program requires the
 user to select one of the menu options before it terminates.
 
-![Screenshot](http://www.brianbarto.info/extern/images/nms/sneakers.gif)
+![Screenshot](http://www.brianbarto.info/media/pubfiles/sneakers.gif)
 
 By default, this project has no dependencies, but it does rely on ANSI/VT100
 terminal escape sequences to recreate the effect. Most modern terminal
@@ -33,14 +35,13 @@ Table of Contents
 2. [Usage](#usage)
 3. [The NMS Library](#the-nms-library)
 4. [License](#license)
-5. [Tips](#tips)
 
 Download and Install
 --------------------
 
 More and more Unix/Linux platforms are including this project in their
 package manager. You may wish to search your package manager to see if it
-is an installation option. If you install form a package manager, please
+is an installation option. If you install from a package manager, please
 check that you have the latest version (`nms -v`). If not, I suggest
 installing from source by following the instructions below.
 
@@ -115,7 +116,8 @@ characters. Other space characters such as tabs and newlines will not be masked.
 
 Set the foreground color of the decrypted text to the color
 specified. Valid options are white, yellow, black, magenta, blue, green,
-or red. This is blue by default.
+red, cyan, or any color value in hex string format (i.e. #FF1234).
+This is blue by default.
 
 `-c`
 
@@ -143,8 +145,3 @@ License
 This program is free software; you can redistribute it and/or modify it
 under the terms of the GNU General Public License. See [LICENSE](LICENSE) for
 more details.
-
-Tips
-----
-
-[Tips are always appreciated!](https://github.com/bartobri/tips)
